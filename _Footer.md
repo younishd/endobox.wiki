@@ -1,1 +1,1 @@
-_endobox_ is open-sourced software licensed under the [MIT license](LICENSE).
+_endobox_ is open-sourced software licensed under the [MIT license](https://github.com/younishd/endobox/blob/master/LICENSE).
