@@ -9,7 +9,7 @@ Welcome to the endobox wiki!
 composer require younishd/endobox
 ```
 
-## Getting Started
+## Hello world
 
 ```php
 $endobox = new endobox\Factory('path/to/templates');
@@ -24,3 +24,14 @@ The template `hello.php` could look like this:
 ```php
 <h1>Hello <?= $subject ?></h1>
 ```
+
+Note that `<?=` is syntactic sugar for `<?php echo`.
+
+## Further reading
+
+- [[Template Types|Template-Types]]
+- [[Assign Data|Assign-Data]]
+- [[Chaining and Nesting|Chaining-and-Nesting]]
+- [[Shared Data|Shared-Data]]
+- [[Template Folders|Template-Folders]]
+- [[Cloning|Cloning]]
