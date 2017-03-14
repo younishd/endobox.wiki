@@ -1,7 +1,7 @@
-- [[__Getting Started__|Home]]
-- [[__Template Types__|Template-Types]]
-- [[__Assign Data__|Assign-Data]]
-- [[__Chaining and Nesting__|Chaining-and-Nesting]]
-- [[__Shared Data__|Shared-Data]]
-- [[__Template Folders__|Template-Folders]]
-- [[__Cloning__|Cloning]]
+- __[[Getting Started|Home]]__
+- __[[Template Types|Template-Types]]__
+- __[[Assign Data|Assign-Data]]__
+- __[[Chaining and Nesting|Chaining-and-Nesting]]__
+- __[[Shared Data|Shared-Data]]__
+- __[[Template Folders|Template-Folders]]__
+- __[[Cloning|Cloning]]__
