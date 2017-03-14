@@ -8,7 +8,7 @@ _endobox_ decides how to render a template according to the __file extension__:
 
 - `.md(x)` is parsed as a __Markdown__ (Extra) template.
 
-- `.md(x).php` is first rendered as __PHP__ then parsed as __Markdown__ (Extra) template. (See [Dynamic Markdown](#dynamic-markdown))
+- `.md(x).php` is first rendered as __PHP__ then parsed as __Markdown__ (Extra) template.
 
 Any other extension is ignored.
 If a template name matches more than one file, the behavior is undefined. Just don't do it.
