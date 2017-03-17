@@ -52,4 +52,4 @@ Let's say this is some `template.php`:
 
 Data is accessible via simple variables where the variable names correspond to the assigned array keys or properties.
 
-Yes, ([[shared data|Shared-Data]]) will also be visible as variables.
+Yes, [[shared data|Shared-Data]] will also be visible as variables.
