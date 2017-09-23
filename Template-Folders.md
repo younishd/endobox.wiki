@@ -7,7 +7,7 @@ $endobox->add_folder('another/path/to/templates');
 Note that _endobox_ will try template folders in the same order they were added.
 
 ```php
-$endobox = new endobox\Factory('path/one');
+$endobox = endobox\Endobox::create('path/one');
 endobox->add_folder('path/two');
 endobox->add_folder('path/three');
 ```
