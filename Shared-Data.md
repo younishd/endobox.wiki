@@ -15,7 +15,7 @@ Now, say we'd like to share the data between `first` and `third`.
 $first->entangle($third);
 ```
 
-![](img/endobox_figure_03.png)
+![Shared data](img/endobox_figure_03.png "Shared data")
 
 That's all! Any data that gets assigned to `first` will automagically be visible to `third` as well (and vice-versa).
 

@@ -1,4 +1,4 @@
-- __[[Getting Started|Home]]__
+- __[[Getting Started|Getting-Started]]__
 - __[[Template Types|Template-Types]]__
 - __[[Assign Data|Assign-Data]]__
 - __[[Chaining and Nesting|Chaining-and-Nesting]]__

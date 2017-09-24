@@ -2,7 +2,7 @@
 
 Linking some boxes together using `append()` and `prepend()`.
 
-![](img/endobox_figure_01.png)
+![Chaining](img/endobox_figure_01.png "Chaining")
 
 ```php
 $first->append($second)->append($third);
@@ -18,7 +18,7 @@ These 3 lines are equivalent, obviously.
 
 Now, calling `render()` would return the concatenated results of the linked boxes.
 
-![](img/endobox_figure_02.png)
+![Chaining](img/endobox_figure_02.png "Chaining")
 
 Note that data is __not__ shared between chained boxes by default. Each box still has its own data. (See [[Shared Data|Shared-Data]])
 
