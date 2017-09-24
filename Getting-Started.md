@@ -1,5 +1,3 @@
-Let's make a hello world example!
-
 ```php
 $factory = endobox\Endobox::create('path/to/templates');
 
@@ -22,4 +20,4 @@ The output would be:
 <h1>Hello world</h1>
 ```
 
-This example code can be found in the `demo/` folder.
+This example can be found in `demo/`.
