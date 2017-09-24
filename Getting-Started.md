@@ -16,8 +16,10 @@ The template `hello.php` could look like this:
 
 Note that `<?=` is syntactic sugar for `<?php echo`.
 
-This example would output:
+The output would be:
 
 ```html
 <h1>Hello world</h1>
 ```
+
+This example code can be found in the `demo/` folder.
