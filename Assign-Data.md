@@ -31,13 +31,41 @@ It's really the same as using arrays.
 You can assign __closures__ to a box just like data!
 
 ```php
-$box->day = function(){ return date('l'); };
+$box->day = function () { return date('l'); };
 ```
 
 Inside your template file you just do:
 
 ```php
 <p>Today is <?= $day ?>.</p>
+```
+
+This would look like this (at least sometimes):
+
+```html
+<p>Today is Tuesday.</p>
+```
+
+You can go even further and actually invoke the variable __just like any function__ and pass some arguments along the way.
+
+Below is a simple closure that wraps some text in a hyperlink if one's provided.
+
+```php
+$box->a = function ($inner, $href) {
+    return $href === null ? $inner : sprintf('<a href="%s">%s</a>', $href, $inner);
+});
+```
+
+Let's try to see this one in action:
+
+```php
+<p>Follow me on <?= $a("Twitter", "https://twitter.com/younishd") ?></p>
+```
+
+This would produce something like this:
+
+```html
+<p><a href="https://twitter.com/younishd">Twitter</a></p>
 ```
 
 ## Access data from within template
