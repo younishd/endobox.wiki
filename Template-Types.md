@@ -28,7 +28,7 @@ This template will first print the content of `$foo` then it is parsed as Markdo
 
 ## Render variable as markdown
 
-You can dynamically render the content of a variable as markdown using the handy `$markdown()` helper function within a template.
+You can dynamically render the content of a variable as __Markdown__ using the handy `$markdown()` helper function within a template.
 
 Let's say you assign some data and you wish to render it as markdown:
 
