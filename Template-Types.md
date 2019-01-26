@@ -26,7 +26,7 @@ If you want a template with _dynamic_ content however, give it the file extensio
 
 This template will first print the content of `$foo` then it is parsed as Markdown.
 
-## Render variable as markdown
+## Render variable as Markdown
 
 You can dynamically render the content of a variable as __Markdown__ using the handy `$markdown()` helper function within a template.
 
