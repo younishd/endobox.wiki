@@ -45,5 +45,5 @@ It's as easy as this:
 And it will now render to:
 
 ```html
-much <em>amaze</em> very <strong>dynamic</strong>
+<p>much <em>amaze</em> very <strong>dynamic</strong></p>
 ```
