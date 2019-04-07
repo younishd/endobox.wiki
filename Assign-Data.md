@@ -65,7 +65,7 @@ Let's try to see this one in action:
 This would produce something like this:
 
 ```html
-<p><a href="https://twitter.com/younishd">Twitter</a></p>
+<p>Follow me on <a href="https://twitter.com/younishd">Twitter</a></p>
 ```
 
 ## Access data from within template
